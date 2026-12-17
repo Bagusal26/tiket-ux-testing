@@ -1,23 +1,22 @@
-# Panduan Bukti Penyebaran Kuesioner (`02-bukti-penyebaran`)
+# Bukti Penyebaran Kuesioner (`02-bukti-penyebaran`)
 
-> **Aturan Keras**: Folder ini **tidak boleh** berisi bukti penyebaran palsu atau hasil rekayasa. Unggah hanya bukti autentik dari aktivitas penyebaran kuesioner yang benar-benar Anda lakukan.
+> **Aturan Keras Anti-Pemalsuan**: Folder ini **tidak boleh** berisi screenshot palsu, data hasil rekayasa, atau respons responden sintetis. Unggah hanya bukti autentik dari pembuatan Google Forms dan penyebaran nyata yang benar-benar Anda lakukan.
 
-## Daftar Bukti yang Harus Diunggah Pengguna
+## Daftar Bukti Wajib yang Harus Dimasukkan
 
-1. **Tangkapan Layar Form Publik**:
-   - Screenshot Google Form **Varian A** dan **Varian B** dalam keadaan aktif menerima respons.
-   - Tangkapan layar halaman ringkasan jumlah respons (*Responses* tab) yang menunjukkan tanggal dan jumlah responden nyata.
-2. **Tangkapan Layar Penyebaran Tautan**:
-   - Screenshot pesan penyebaran di grup/kanal nyata (WhatsApp, LINE, Discord, Telegram, atau media sosial kampus) dengan informasi pribadi/nomor kontak disamarkan (*blur*) bila perlu.
-   - Pastikan terlihat pembagian tautan **Varian A** dan **Varian B** secara seimbang.
-3. **Catatan Waktu Penyebaran** (opsional di file `log-penyebaran.md`):
-   - Tanggal mulai, tanggal selesai, kanal penyebaran, dan catatan kendala lapangan (bila ada).
+Silakan unggah 5 kategori bukti berikut setelah Anda menjalankan [create-google-forms.gs](../01-kuesioner/create-google-forms.gs) dan menyebarkan kedua formulir:
 
-## Penamaan Berkas yang Disarankan
+1. **Screenshot Google Forms Varian A** (`01-form-varianA.png`)
+   - Menunjukkan halaman formulir Varian A aktif dengan judul *"Evaluasi Pengalaman Pemesanan Tiket Pesawat Online (Seri A)"*, persetujuan anonim, dan tautan situs.
+2. **Screenshot Google Forms Varian B** (`02-form-varianB.png`)
+   - Menunjukkan halaman formulir Varian B aktif (*Seri B*) dengan urutan Website 1 dan Website 2 yang sudah ditukar.
+3. **Screenshot Formulir Saat Dibagikan** (`03-bagikan-formA.png`, `04-bagikan-formB.png`)
+   - Tangkapan layar dialog **Send / Bagikan** tautan formulir (atau tampilan link pengisian aktif) untuk Varian A dan Varian B.
+4. **Screenshot Jumlah Respons** (`05-jumlah-respons-varianA.png`, `06-jumlah-respons-varianB.png`)
+   - Tangkapan layar tab **Responses** (atau ringkasan Google Sheets respons) pada kedua formulir yang memperlihatkan jumlah responden nyata yang masuk.
+5. **Bukti Penyebaran Kepada Responden** (`07-sebar-grup-1.png`, `08-sebar-grup-2.png`, dst.)
+   - Tangkapan layar / foto saat tautan Varian A dan Varian B dibagikan kepada responden di grup chat nyata (WhatsApp, LINE, Discord, Telegram, atau pengumuman kelas). Disarankan menyamarkan (*blur*) nomor telepon/identitas pribadi responden lain.
 
-- `01-form-varianA-live.png`
-- `02-form-varianB-live.png`
-- `03-share-grup-1.png`
-- `04-share-grup-2.png`
-- `05-ringkasan-respons-A.png`
-- `06-ringkasan-respons-B.png`
+## Catatan Tambahan (Opsional)
+
+Anda dapat menambahkan berkas `log-penyebaran.md` di folder ini untuk mencatat tanggal mulai penyebaran, tanggal penutupan, kanal yang digunakan, serta jumlah responden Varian A (`nA`) dan Varian B (`nB`).

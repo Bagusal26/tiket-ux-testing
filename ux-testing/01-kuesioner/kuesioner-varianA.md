@@ -32,7 +32,7 @@ Terima kasih telah berpartisipasi dalam penelitian tugas kuliah Rekayasa Interak
 ---
 
 ## Bagian C1: Evaluasi Website 1
-**Tautan Website 1**: `TODO: Tempel URL deploy Website 1 (PRD Only)`
+**Tautan Website 1**: https://tiket-prd-only-production.up.railway.app
 
 *Instruksi Umum*: Buka Website 1 pada tab baru (disarankan di jendela ponsel atau layar Anda saat ini). Kerjakan tiga tugas berikut secara berurutan, lalu jawab pertanyaan di bawah setiap tugas.
 
@@ -77,7 +77,7 @@ Terima kasih telah berpartisipasi dalam penelitian tugas kuliah Rekayasa Interak
 ---
 
 ## Bagian C2: Evaluasi Website 2
-**Tautan Website 2**: `TODO: Tempel URL deploy Website 2 (PRD+UX Skill)`
+**Tautan Website 2**: https://tiket-prd-ux-skill-production.up.railway.app
 
 *Instruksi Umum*: Tutup tab Website 1, lalu buka Website 2. Kerjakan tiga tugas yang sama secara berurutan.
 

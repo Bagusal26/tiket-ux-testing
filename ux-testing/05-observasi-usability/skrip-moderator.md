@@ -3,7 +3,9 @@
 Gunakan skrip ini secara netral dan konsisten untuk minimal **3 partisipan langsung (`P1`, `P2`, `P3`)**. Seimbangkan urutan website antar partisipan (mis. `P1`: PRD Only lalu PRD+UX; `P2`: PRD+UX lalu PRD Only; `P3`: PRD Only lalu PRD+UX).
 
 ## 1. Persiapan Sebelum Sesi
-- Siapkan perangkat uji (ponsel atau browser viewport `360px`) dengan tab bersih untuk **Website 1** dan **Website 2** (`TODO: Isi URL kedua website`).
+- Siapkan perangkat uji (ponsel atau browser viewport `360px`) dengan tab bersih untuk kedua situs live (urutkan sesuai Varian A atau Varian B tanpa memperlihatkan nama repo):
+  - **PRD Only**: https://tiket-prd-only-production.up.railway.app
+  - **PRD + UX Skill**: https://tiket-prd-ux-skill-production.up.railway.app
 - Siapkan stopwatch/pencatat waktu, alat perekam layar/suara (jika partisipan menyetujui), dan `lembar-observasi.md`.
 - Pastikan tidak menampilkan nama repo atau label "versi lama/baru".
 
